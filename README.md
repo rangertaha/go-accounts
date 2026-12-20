@@ -4,7 +4,7 @@
 
 Golang user accounts and management boilerplate code for a RESTful API.
 
-It sets up routes on an [echo](https://github.com/labstack/echo) server under `/account` with a [cobra](https://github.com/spf13/cobra) command and [viper](https://github.com/spf13/viper) config. The handlers are empty stubs; this was never finished.
+It lays out routes for an [echo](https://github.com/labstack/echo) server under `/account`, with a [cobra](https://github.com/spf13/cobra) command and [viper](https://github.com/spf13/viper) config. It was never finished and doesn't build: there's no `go.mod`, the handlers are empty `net/http` functions instead of echo handlers, and `LoginRequired` isn't echo middleware.
 
 ## Routes
 
@@ -20,6 +20,8 @@ It sets up routes on an [echo](https://github.com/labstack/echo) server under `/
 
 ## TODO
 
-* Implement the handlers
+* Add a `go.mod`
+* Implement the handlers as echo handlers
+* Make `LoginRequired` echo middleware
 * User storage
 * Tests
